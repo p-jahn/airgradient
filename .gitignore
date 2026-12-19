@@ -6,3 +6,5 @@
 platformio.ini
 .gitmodules
 lib/airgradient-arduino*
+.agents/hooks.json
+.amp/plugins/entire.ts
